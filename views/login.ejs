@@ -1,0 +1,20 @@
+<%- include('partials/header.ejs') -%>
+
+<div class="container">
+    <h1 class="sign-up-heading">Welcome back!</h1>
+    <% if (locals.error) { %>
+    <p class="error-main"><%= error %></p>
+    <% } %>
+    <form action="/auth/login" method="POST" id="form" autocomplete="off">
+        <label for="email">email</label>
+        <input type="email" name="email" id="email" placeholder="Enter your email" required />
+        <p id="email-error" class="error"></p>
+        <label for="password">password</label>
+        <input type="password" name="password" id="password" minlength="8" maxlength="16" placeholder="Enter your password" required />
+        <p id="password-error" class="error"></p>
+        <button type="submit" class="btn">sign in</button>
+    </form>
+    <p class="change-login">Don't have an account? <a href="/auth/signup">Sign up</a></p>
+</div>
+
+<%- include('partials/footer.ejs') -%>

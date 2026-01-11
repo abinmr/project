@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" type="image/avif" href="/images/icon.avif" />
+        <link rel="stylesheet" href="/styles/admin.css" />
+        <script type="module" src="/scripts/admin.js"></script>
+        <title>PROJECT</title>
+    </head>
+    <body>
+        <form action="/auth/logout" method="POST" autocomplete="off">
+            <button type="submit" class="btn">logout</button>
+        </form>
+        <div class="admin-container">
+            <form action="/app/admin/search" method="POST">
+                <input type="text" name="search" placeholder="search" class="search-input" />
+                <button type="submit" class="search-btn">search</button>
+            </form>
+        </div>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th scope="col">ID</th>
+                    <th scope="col">Email</th>
+                    <th scope="col">Blocked</th>
+                    <th scope="col" colspan="3" style="width: 100px">Action</th>
+                </tr>
+            </thead>
+            <% if (locals.users) { users.forEach((user) => { %>
+            <tbody>
+                <tr>
+                    <td><%= user._id %></td>
+                    <td class="email"><%= user.email %></td>
+                    <td class="blocked"><%= user.isBlocked %></td>
+                    <td>
+                        <button id="edit" data-id="<%= user._id %>" class="edit-btn">edit</button>
+                        <button id="save" data-id="<%= user._id %>" class="save-btn">save</button>
+                    </td>
+                    <td><button id="delete" class="delete-btn" data-id="<%= user._id %>">Delete</button></td>
+                </tr>
+            </tbody>
+            <% }); } %>
+        </table>
+    </body>
+</html>

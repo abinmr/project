@@ -1,0 +1,10 @@
+<%- include('partials/header.ejs') -%>
+
+<div class="home-container">
+    <h1>Welcome to home page</h1>
+    <form action="/auth/logout" method="POST">
+        <button class="btn logout-btn" type="submit">logout</button>
+    </form>
+</div>
+
+<%- include('partials/footer.ejs') -%>

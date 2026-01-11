@@ -1,0 +1,10 @@
+<%- include('partials/header.ejs') -%>
+
+<div>
+    <h1>You are blocked from accessing this site.</h1>
+</div>
+<form style="margin-left: 1rem" action="/auth/logout" method="POST">
+    <button type="submit" class="btn logout-btn">logout</button>
+</form>
+
+<%- include('partials/footer.ejs') -%>

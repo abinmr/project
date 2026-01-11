@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    background-color: #dc3545;
+    color: #fff;
+    margin-top: 2rem;
+}
+
+.admin-container {
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.search-btn {
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    background-color: #0dcaf0;
+    color: #fff;
+    margin-left: 1rem;
+}
+
+.search-input {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 20px;
+    outline: none;
+}
+
+.table {
+    margin-top: 4rem;
+    font-size: 20px;
+    text-align: center;
+    white-space: normal;
+    word-break: break-all;
+}
+
+table,
+th,
+tr,
+td {
+    border: 1px solid black;
+}
+
+th {
+    padding-inline: 12px;
+    padding-block: 4px;
+    width: 300px;
+}
+
+td {
+    padding-inline: 12px;
+    padding-block: 4px;
+}
+
+.edit-btn {
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    background-color: #0dcaf0;
+    color: #fff;
+    margin-inline: 4px;
+}
+
+.save-btn {
+    display: none;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    background-color: #198754;
+    color: #fff;
+}
+
+.delete-btn {
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    background-color: #dc3545;
+    color: #fff;
+}
